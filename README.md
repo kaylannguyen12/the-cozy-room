@@ -221,7 +221,7 @@ Computer Graphics Final Project
 University of Massachusetts Boston  
 Fall 2026
 
-[GitHub Profile](https://github.com/kayla-nguyen009)
+[GitHub Profile](https://github.com/kaylannguyen12)
 
 ## Acknowledgments
 
