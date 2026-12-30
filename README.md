@@ -1,4 +1,4 @@
-﻿# The Cozy Room
+# The Cozy Room
 
 An interactive 3D multiplayer voice chat application inspired by
 Discord and Animal Crossing, developed as a computer graphics
@@ -122,9 +122,8 @@ npm.cmd start
 ### Local Testing
 
 The application supports local testing without LiveKit credentials.
-Users can explore the 3D environment, select characters, test
-microphone-responsive animations and interact with a simulated
-second character using the Two-character test feature.
+Users can explore the 3D environment, select characters, and test
+microphone-responsive animations.
 
 ### Multiplayer Configuration (Optional)
 
